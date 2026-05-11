@@ -1,0 +1,21 @@
+{
+  "name": "simple-webapp",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "dagre": "^0.8.5",
+    "preact": "^10.27.2",
+    "reactflow": "^11.11.4",
+    "vis-network": "^10.0.2"
+  },
+  "devDependencies": {
+    "@preact/preset-vite": "^2.10.2",
+    "vite": "^7.2.2"
+  }
+}

@@ -1,0 +1,53 @@
+/* === RESET GENERAL === */
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+/* === CONFIGURACIÓN BASE === */
+body {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  background-color: #f6f7fb;
+  color: #213547;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* === ENLACES === */
+a {
+  color: #06b6d4;
+  text-decoration: none;
+}
+a:hover {
+  text-decoration: underline;
+}
+
+/* === BOTONES === */
+button {
+  border: none;
+  border-radius: 8px;
+  padding: 0.6em 1.2em;
+  font-size: 1em;
+  cursor: pointer;
+  transition: all 0.25s;
+}
+
+button:hover {
+  opacity: 0.9;
+}
+
+/* === TITULOS === */
+h1,
+h2,
+h3 {
+  margin: 0;
+}
